@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(228, 170, 115);
+}
+ 
+div {
+    color:rgb(255, 230, 37)
+}
+ 
+.caixa {
+    padding: 40px;
+    font-size: 18px;
+   
+    border-top: 5px solid rgb(255, 0, 0);    
+    border-right: 5px dashed rgb(46, 142, 8);  
+    border-bottom: 5px dotted purple;
+    border-left: 5px double rgb(43, 9, 193);  
+}

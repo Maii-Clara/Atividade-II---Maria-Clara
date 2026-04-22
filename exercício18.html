@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Modal</title>
+  <link rel="stylesheet" href="main18.css">
+</head>
+<body>
+
+  <button id="abrirBtn">Abrir Modal</button>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-conteudo">
+      <h2>Modal Centralizado</h2>
+      <p>Este é um exemplo de modal.</p>
+      <button id="fecharBtn">Fechar</button>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById("modal");
+    const abrirBtn = document.getElementById("abrirBtn");
+    const fecharBtn = document.getElementById("fecharBtn");
+
+    abrirBtn.onclick = function() {
+      modal.style.display = "flex";
+    }
+
+    fecharBtn.onclick = function() {
+      modal.style.display = "none";
+    }
+
+    // Fecha se clicar fora do modal
+    window.onclick = function(event) {
+      if (event.target === modal) {
+        modal.style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+</html>

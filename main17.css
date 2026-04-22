@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: #e4c9a6;
+    text-align: center;
+}
+h1 {
+    font-size: 48px;
+    color: #d4530e;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3); /* Sombra no texto */
+}

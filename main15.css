@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d8ffe6;
+}
+ 
+.menu {
+    background-color: #7d8ed6;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+ 
+ 
+.menu a {
+    color: white;              
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+ 
+.menu a:hover {
+    background-color: #cf2eb5;    
+}

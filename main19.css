@@ -1,0 +1,15 @@
+body {
+    background-color: rgb(189, 218, 244);
+}
+
+.caixa {
+    width: 150px;
+    height: 150px;
+    background-color: #c43df5;
+    margin: 100px auto;
+    transition: transform 0.4s ease;
+}
+
+.caixa:hover {
+    transform: scale(1.3);
+}
